@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="184" viewBox="0 0 800 184" role="img" aria-labelledby="title desc">
+<title id="title">Ali Siam · London, UK</title>
+<desc id="desc">Software engineering and cybersecurity. A telescope looks out over the London skyline under a mint moon.</desc>
+<style>
+@keyframes blink { 0%,45%,100% {opacity:1} 60%,85% {opacity:.18} }
+@media (prefers-reduced-motion: no-preference) { .cursor { animation:blink 2.8s ease-in-out infinite } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation:none } }
+</style>
+<defs>
+ <radialGradient id="sky" cx="82%" cy="76%" r="54%">
+  <stop stop-color="#29616b"/><stop offset=".52" stop-color="#133343"/><stop offset="1" stop-color="#0a1521"/>
+ </radialGradient>
+ <linearGradient id="moon" x2="0" y2="1">
+  <stop stop-color="#dcffdd"/><stop offset="1" stop-color="#64cfc5"/>
+ </linearGradient>
+ <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke="#0a1521" stroke-width="1.4"/></pattern>
+ <pattern id="windows" width="10" height="9" patternUnits="userSpaceOnUse"><path d="M0 3h4" stroke="#679caa" stroke-width="2"/></pattern>
+ <clipPath id="frame"><rect width="800" height="184" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="800" height="184" fill="url(#sky)"/>
+<g font-family="Menlo,Consolas,monospace" font-size="16" fill="#8be5c6">
+<path d="M31 24l8 7-8 7" fill="none" stroke="#8be5c6" stroke-width="3"/>
+<text x="50" y="36" letter-spacing="1.5">naziulsiam / london, uk</text>
+<path class="cursor" d="M309 38h12" stroke="#8be5c6" stroke-width="3"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="25" y="114" font-size="83" font-weight="700" letter-spacing="-4" fill="#f0f8f5">Ali Siam</text>
+<text x="31" y="153" font-size="21" fill="#c8dee4">Software engineering &amp; cybersecurity</text>
+</g>
+<g fill="none" stroke="#578593" opacity=".66">
+<path d="M403 131Q533 -23 815 16" stroke-dasharray="2 5"/>
+<path d="M428 6Q616 142 823 81" opacity=".54"/>
+<circle cx="637" cy="94" r="85"/><circle cx="637" cy="94" r="92" stroke-dasharray="1 6"/>
+</g>
+<circle cx="637" cy="94" r="73" fill="url(#moon)"/>
+<path fill="#95d2c2" opacity=".55" d="M565 81h51l-25 2h-26zm96-41h24l3 3h-46zm-4 59h52l-1 4h-77z"/>
+<path stroke="#b4f7e1" stroke-width="1.6" d="M473 68h14m-7-7v14m258-39h12m-6-6v12M520 23h7m-3-4v8m245 39h6m-3-3v6M428 92h6m-3-3v6"/>
+<path stroke="#dbfff6" stroke-linecap="round" stroke-width="2" d="M398 43h.1m54-15h.1m56 73h.1m34-44h.1m217 46h.1m20-85h.1M706 9h.1"/>
+<!-- The City, behind the hill -->
+<path fill="#204552" d="M404 184v-47h22v-20h10v16h10V99l19 16v32h20v-17h9v-10h13v15h9q-4-32 10-48 14 16 10 48h8v-30h10v17h12v-10h26v26h119v-18h19v-16h10v32h31V96h19v19h20v77z"/>
+<path fill="#102737" d="M420 184v-35h30v-18h19l16-66 5 38 2-18 7 68h16v-12h20v-14h13v13h18v-22h25v31h133v-18h24v-16h12V90h6v29h16v18h22v52z"/>
+<path fill="url(#windows)" d="M475 144l10-60v60zm46-17 5-29 6 29zm48 15v-22h14v22zm181-2v-19h25v19z"/>
+<path fill="#091521" d="M352 184q52-4 102-13c82-17 131-31 190-30 86 0 128 22 164 20v26z"/>
+<!-- Copper dome and equatorial telescope -->
+<g transform="translate(632 115)">
+<path fill="#0a1823" d="M-49 0a49 49 0 0 1 98 0v39h-98z"/>
+<path fill="#467e82" d="M-46-4q4-37 38-42-15 12-16 42z"/>
+<path fill="url(#hatch)" d="M-46-4q4-37 38-42-15 12-16 42z"/>
+<path fill="#83ddbf" d="M-20-4q2-35 15-42-7 17-6 42z"/>
+<g transform="rotate(-36)">
+<path fill="#091521" d="M28-19h56v15H28zM77-23h11V0H77zM60-22h6V0h-6z"/>
+<path stroke="#559798" stroke-width="3" d="M39-15h36"/>
+</g>
+<path d="M-53 0H53v8H-53z" fill="#0d2332" stroke="#71baa9" stroke-width="2"/>
+<path stroke="#3f6876" stroke-width="3" d="M-43 11v22m6-22v21m6-22v20m55-19v20m6-20v20m6-20v22"/>
+<path stroke="#ffe1a3" stroke-width="6" d="M-20 16v10m10-10v10M0 16v10m10-10v10"/>
+</g>
+<path stroke="#5d8c91" fill="none" d="M510 179q100-34 215-13m-167 15q51-16 108-13"/>
+</g></svg>

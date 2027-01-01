@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="198" viewBox="0 0 360 198" role="img" aria-labelledby="title desc">
+<title id="title">WeatherDash</title>
+<desc id="desc">A crescent moon above layered clouds and slanting rain.</desc>
+
+<defs>
+  <radialGradient id="sky" cx="50%" cy="31%" r="68%">
+    <stop stop-color="#285470"/><stop offset="1" stop-color="#0a1521"/>
+  </radialGradient>
+  <linearGradient id="light" x2=".32" y2="1">
+    <stop stop-color="#f4fff1"/><stop offset="1" stop-color="#7ce3ed"/>
+  </linearGradient>
+  <linearGradient id="steel" x2=".6" y2="1">
+    <stop stop-color="#386376"/><stop offset="1" stop-color="#102332"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="358" height="196" rx="14" fill="url(#sky)" stroke="#284454" stroke-width="2"/>
+<g fill="none" stroke="#7ce3ed" opacity=".34">
+  <circle cx="180" cy="74" r="65" stroke-dasharray="2 6"/>
+  <path d="M22 116Q163 136 337 24M23 51Q159 16 336 112" opacity=".5"/>
+</g>
+<path stroke="#7ce3ed" stroke-width="2" d="M36 79h10m-5-5v10M83 26h6m-3-3v6M277 108h10m-5-5v10M292 59h5m-2.5-2.5v5"/>
+<path stroke="#acd6db" stroke-width="3" stroke-linecap="round" d="M61 108h.1M108 60h.1M255 26h.1M319 92h.1M43 35h.1"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M224 17a43 43 0 1 0 39 57q-57 4-39-57" fill="#ffe3a3"/>
+  <path d="M145 92a20 20 0 0 1 20-27 33 33 0 0 1 64 10 19 19 0 1 1 6 37h-85z" fill="url(#steel)" stroke="#6bacc8" stroke-width="2"/>
+  <path d="M123 103a22 22 0 1 1 6-43 36 36 0 0 1 70 11 17 17 0 1 1 5 32z" fill="url(#light)"/>
+  <path d="M108 84q10 8 27 6h76q-3 9-13 9h-76q-11-2-14-15" fill="#5abaca"/>
+  <path d="M137 113l-9 15m29-15-13 22m36-22-8 14m30-12-11 19m32-13-5 8" stroke="#8fe6ee" stroke-width="5"/>
+  <path d="M251 34v14m-7-7h14M95 45h9m-4-4v8" stroke="#ffedbf" stroke-width="3"/>
+</g>
+<text x="180" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="-.9" fill="#f0f8f5">WeatherDash</text>
+<path d="M310 178l18-18m-15 0h15v15" fill="none" stroke="#7ce3ed" stroke-width="4"/>
+</svg>

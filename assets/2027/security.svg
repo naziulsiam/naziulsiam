@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>Application security</title>
+<rect width="80" height="80" rx="16" fill="#0a1521"/>
+<circle cx="40" cy="40" r="35" fill="#112637" stroke="#b7afff" stroke-opacity=".6" stroke-dasharray="1 5"/>
+<g fill="none" stroke="#b7afff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="20" y="32" width="40" height="31" rx="6" fill="#353664"/><path d="M28 32V24a12 12 0 0 1 24 0v8"/><circle cx="40" cy="45" r="3" fill="#f0f8ff" stroke="#f0f8ff"/><path d="M40 46v7" stroke="#f0f8ff"/>
+</g>
+</svg>

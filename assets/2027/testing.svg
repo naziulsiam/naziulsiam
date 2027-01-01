@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>Application testing</title>
+<rect width="80" height="80" rx="16" fill="#0a1521"/>
+<circle cx="40" cy="40" r="35" fill="#112637" stroke="#92d9ff" stroke-opacity=".6" stroke-dasharray="1 5"/>
+<g fill="none" stroke="#92d9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="18" width="49" height="37" rx="5"/><path d="M13 28h47m-40-5h1m6 0h1M23 38h10m-10 8h6"/>
+  <circle cx="49" cy="48" r="12" fill="#153743" stroke="#e2fff5"/><path d="M58 57l9 9" stroke-width="5" stroke="#e2fff5"/>
+</g>
+</svg>
