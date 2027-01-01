@@ -1,68 +1,65 @@
-![Ali Siam — Cybersecurity, Software and Systems](./assets/header.svg)
-
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE)](https://alisiam.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=22D3EE)](https://linkedin.com/in/naziulsiam)
-[![Email](https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:naziulsiam3@gmail.com)
+# Ali Siam
+**Full-stack development · Cybersecurity · Product engineering**
+
+BSc (Hons) Computer Science, London South Bank University  
+London, United Kingdom
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1B4332?style=for-the-badge&logo=vercel&logoColor=white)](https://alisiam.vercel.app/)
+[![Babui](https://img.shields.io/badge/Babui-334155?style=for-the-badge&logoColor=white)](https://babui.co.uk/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naziulsiam)
 
 </div>
 
-## `./whoami`
+---
 
-> Security-minded Computer Science student who enjoys building practical products and understanding how systems fail.
+## About me
 
-I study **BSc Computer Science at London South Bank University**. Before moving to the UK, I worked as a **Junior Software Engineer in penetration testing**, testing web and mobile applications and reporting security findings.
+I'm a Computer Science student and security-minded developer building practical, people-focused digital products. My background in penetration testing shapes how I approach software: thoughtful interfaces, reliable systems and security from the start.
 
-I also founded and lead the **LSBU ZeroDay Cyber Security Society**, organising technical sessions, security awareness events, demonstrations, and student activities.
+### What I'm working on
 
-![Technical stack](./assets/stack.svg)
+- **Babui · Co-founder & CTO (voluntary)** — developing web experiences and NFC-powered digital profiles, including secure account activation and self-managed profiles.
+- **14 Parish · University placement** — developing the restaurant's website and exploring tools for stock management and staff operations.
+- **LSBU ZeroDay · Founder** — building a student cybersecurity community through workshops, awareness events and hands-on learning.
 
-## `./featured-work`
+Previously, I worked in junior penetration testing at SoftBD, testing web and mobile applications and documenting security findings.
 
-<a href="https://github.com/naziulsiam/cybersense">
-  <img src="./assets/projects/cybersense.svg" width="100%" alt="CyberSense project" />
-</a>
+## Selected work
 
-<a href="https://github.com/naziulsiam/ieltshala">
-  <img src="./assets/projects/ieltshala.svg" width="100%" alt="IELTShala project" />
-</a>
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **Babui** | Web design studio and NFC-powered digital identity products for people and businesses. | [Website ↗](https://babui.co.uk/) |
+| **14 Parish** | Responsive restaurant website with menu, location and ordering links. | [Repository ↗](https://github.com/naziulsiam/14parish) |
+| **CyberSense** | Interactive cybersecurity awareness training through real-world scenarios and feedback. | [Repository ↗](https://github.com/naziulsiam/cybersense) |
+| **ZeroQR** | Client-side QR code generator with custom branding and export options. | [Repository ↗](https://github.com/naziulsiam/zeroqr) |
+| **WeatherDash** | Responsive weather dashboard with animated forecasts and data visualisations. | [Repository ↗](https://github.com/naziulsiam/weatherdash) |
+| **ToolJam** | A collection of everyday web utilities, built with Next.js and TypeScript. | [Repository ↗](https://github.com/naziulsiam/tooljam) |
 
-<a href="https://github.com/naziulsiam/weatherdash">
-  <img src="./assets/projects/weatherdash.svg" width="100%" alt="WeatherDash project" />
-</a>
+More work, experiments and my background are available in my [personal portfolio](https://alisiam.vercel.app/).
 
-<a href="https://github.com/naziulsiam/tooljam">
-  <img src="./assets/projects/tooljam.svg" width="100%" alt="ToolJam project" />
-</a>
+## Technical toolkit
 
-<a href="https://github.com/naziulsiam/zeroday-linktree">
-  <img src="./assets/projects/zeroday.svg" width="100%" alt="LSBU ZeroDay project" />
-</a>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Python, Java, SQL, Bash |
+| **Web & UI** | React, Next.js, Tailwind CSS, HTML, CSS |
+| **Backend & data** | Node.js, PostgreSQL, Supabase |
+| **Security** | Burp Suite, Nmap, OWASP ZAP, web application security testing |
+| **Development & deployment** | Git, GitHub, Linux, Vercel, Docker |
 
-<a href="https://github.com/naziulsiam/pattysource">
-  <img src="./assets/projects/pattysource.svg" width="100%" alt="PattySource project" />
-</a>
+## Beyond the keyboard
 
-## `./beyond-code`
+- Founded [LSBU ZeroDay Cyber Security Society](https://github.com/naziulsiam/zeroday-linktree).
+- Former Bangladesh Red Crescent Youth volunteer.
+- Interested in secure product development, defensive cybersecurity and usable technology.
 
-- **Founding President** — LSBU ZeroDay Cyber Security Society
-- **Cybersecurity experience** — web, mobile, and API security testing
-- **Community** — former Bangladesh Red Crescent Youth volunteer
-- **Current direction** — defensive security, secure development, and practical full-stack engineering
-
-## `./current-status`
-
-```text
-location    London, United Kingdom
-education   BSc Computer Science @ LSBU
-focus       Cybersecurity + Software Engineering
-status      Open to UK placement opportunities
-```
+---
 
 <div align="center">
 
-### Build securely. Learn continuously. Share what matters.
+**Build with purpose. Think securely. Keep learning.**
 
 [Portfolio](https://alisiam.vercel.app/) · [LinkedIn](https://linkedin.com/in/naziulsiam) · [Email](mailto:naziulsiam3@gmail.com)
 
