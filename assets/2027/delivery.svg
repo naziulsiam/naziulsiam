@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>Infrastructure and delivery</title>
+<rect width="80" height="80" rx="16" fill="#0a1521"/>
+<circle cx="40" cy="40" r="35" fill="#112637" stroke="#ffca86" stroke-opacity=".6" stroke-dasharray="1 5"/>
+<g fill="none" stroke="#ffca86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M21 24v32m38-31v7q0 9-10 9H31q-10 0-10 12"/>
+  <g fill="#5a412d" stroke="#fff2d4"><circle cx="21" cy="20" r="7"/><circle cx="59" cy="20" r="7"/><circle cx="21" cy="60" r="7"/></g>
+</g>
+</svg>

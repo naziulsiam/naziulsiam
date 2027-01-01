@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="198" viewBox="0 0 360 198" role="img" aria-labelledby="title desc">
+<title id="title">ZeroQR</title>
+<desc id="desc">A stylised QR pattern framed by scanner guides.</desc>
+<style>
+@keyframes scan { from { transform:translateY(-34px) } to { transform:translateY(43px) } }
+@media (prefers-reduced-motion: no-preference) { .zeroqr-signal { animation: scan 6s ease-in-out infinite alternate } }
+@media (prefers-reduced-motion: reduce) { .zeroqr-signal { animation: none } }
+</style>
+<defs>
+  <radialGradient id="sky" cx="50%" cy="31%" r="68%">
+    <stop stop-color="#413c70"/><stop offset="1" stop-color="#0a1521"/>
+  </radialGradient>
+  <linearGradient id="light" x2=".32" y2="1">
+    <stop stop-color="#f4fff1"/><stop offset="1" stop-color="#b7a6ff"/>
+  </linearGradient>
+  <linearGradient id="steel" x2=".6" y2="1">
+    <stop stop-color="#386376"/><stop offset="1" stop-color="#102332"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="358" height="196" rx="14" fill="url(#sky)" stroke="#284454" stroke-width="2"/>
+<g fill="none" stroke="#b7a6ff" opacity=".34">
+  <circle cx="180" cy="74" r="65" stroke-dasharray="2 6"/>
+  <path d="M22 116Q163 136 337 24M23 51Q159 16 336 112" opacity=".5"/>
+</g>
+<path stroke="#b7a6ff" stroke-width="2" d="M36 79h10m-5-5v10M83 26h6m-3-3v6M277 108h10m-5-5v10M292 59h5m-2.5-2.5v5"/>
+<path stroke="#acd6db" stroke-width="3" stroke-linecap="round" d="M61 108h.1M108 60h.1M255 26h.1M319 92h.1M43 35h.1"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <rect x="128" y="21" width="104" height="104" rx="11" fill="url(#light)"/>
+  <path d="M116 42V17h25m78 0h25v25m0 62v25h-25m-78 0h-25v-25" stroke="#b9a8ff" stroke-width="4" fill="none"/>
+  <g fill="#1f1e39">
+    <path fill-rule="evenodd" d="M140 33h32v32h-32zm6 6v20h20V39zm42-6h32v32h-32zm6 6v20h20V39zm-54 42h32v32h-32zm6 6v20h20V87z"/>
+    <path d="M151 44h10v10h-10zm48 0h10v10h-10zm-48 48h10v10h-10zm26-59h6v16h-6zm0 23h6v21h-19v-7h13zm-37 14h16v6h-16zm49 0h11v13h-6v-6h-5zm18 0h13v7h-13zm-30 13h11v7h-5v10h-6zm17 6h12v-7h6v12h8v7h-13v-6h-13zm-6 11h12v13h-6v-7h-6zm19 7h13v6h-13zm-30 0h6v6h-6z"/>
+  </g>
+  <path class="zeroqr-signal" d="M121 68h118" stroke="#67ffe2" stroke-width="3"/>
+</g>
+<text x="180" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="-.9" fill="#f0f8f5">ZeroQR</text>
+<path d="M310 178l18-18m-15 0h15v15" fill="none" stroke="#b7a6ff" stroke-width="4"/>
+</svg>

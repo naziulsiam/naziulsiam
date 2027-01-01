@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="198" viewBox="0 0 360 198" role="img" aria-labelledby="title desc">
+<title id="title">14 Parish</title>
+<desc id="desc">A restaurant cloche with brass highlights and rising steam.</desc>
+
+<defs>
+  <radialGradient id="sky" cx="50%" cy="31%" r="68%">
+    <stop stop-color="#624534"/><stop offset="1" stop-color="#0a1521"/>
+  </radialGradient>
+  <linearGradient id="light" x2=".32" y2="1">
+    <stop stop-color="#f4fff1"/><stop offset="1" stop-color="#ffc479"/>
+  </linearGradient>
+  <linearGradient id="steel" x2=".6" y2="1">
+    <stop stop-color="#386376"/><stop offset="1" stop-color="#102332"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="358" height="196" rx="14" fill="url(#sky)" stroke="#284454" stroke-width="2"/>
+<g fill="none" stroke="#ffc479" opacity=".34">
+  <circle cx="180" cy="74" r="65" stroke-dasharray="2 6"/>
+  <path d="M22 116Q163 136 337 24M23 51Q159 16 336 112" opacity=".5"/>
+</g>
+<path stroke="#ffc479" stroke-width="2" d="M36 79h10m-5-5v10M83 26h6m-3-3v6M277 108h10m-5-5v10M292 59h5m-2.5-2.5v5"/>
+<path stroke="#acd6db" stroke-width="3" stroke-linecap="round" d="M61 108h.1M108 60h.1M255 26h.1M319 92h.1M43 35h.1"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="180" cy="121" rx="97" ry="8" fill="#101d26"/>
+  <path d="M117 65c-18-14 14-17-2-34m126 34c17-14-13-17 2-34M134 43q-6-7 3-15" fill="none" stroke="#ffcd92" stroke-width="3"/>
+  <circle cx="180" cy="40" r="10" fill="url(#light)" stroke="#132937" stroke-width="3"/>
+  <path d="M110 105a70 59 0 0 1 140 0" fill="url(#light)"/>
+  <path d="M118 105q4-49 63-56-25 11-28 56m31-56q47 15 42 56h20q-5-50-62-56" fill="#db8a49"/>
+  <path d="M123 93q6-22 29-33" stroke="#fff2c8" fill="none" stroke-width="5"/>
+  <path d="M91 108h178l-17 12H108z" fill="url(#steel)" stroke="#ffcf89" stroke-width="3"/>
+  <path d="M170 73h5v17m18 0V72l-11 12h15" fill="none" stroke="#653c29" stroke-width="4"/>
+</g>
+<text x="180" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="-.9" fill="#f0f8f5">14 Parish</text>
+<path d="M310 178l18-18m-15 0h15v15" fill="none" stroke="#ffc479" stroke-width="4"/>
+</svg>

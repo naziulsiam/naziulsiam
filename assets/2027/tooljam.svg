@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="198" viewBox="0 0 360 198" role="img" aria-labelledby="title desc">
+<title id="title">ToolJam</title>
+<desc id="desc">An open red toolbox holds a spanner, ruler and screwdriver.</desc>
+
+<defs>
+  <radialGradient id="sky" cx="50%" cy="31%" r="68%">
+    <stop stop-color="#573d43"/><stop offset="1" stop-color="#0a1521"/>
+  </radialGradient>
+  <linearGradient id="light" x2=".32" y2="1">
+    <stop stop-color="#f4fff1"/><stop offset="1" stop-color="#ffa38c"/>
+  </linearGradient>
+  <linearGradient id="steel" x2=".6" y2="1">
+    <stop stop-color="#386376"/><stop offset="1" stop-color="#102332"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="358" height="196" rx="14" fill="url(#sky)" stroke="#284454" stroke-width="2"/>
+<g fill="none" stroke="#ffa38c" opacity=".34">
+  <circle cx="180" cy="74" r="65" stroke-dasharray="2 6"/>
+  <path d="M22 116Q163 136 337 24M23 51Q159 16 336 112" opacity=".5"/>
+</g>
+<path stroke="#ffa38c" stroke-width="2" d="M36 79h10m-5-5v10M83 26h6m-3-3v6M277 108h10m-5-5v10M292 59h5m-2.5-2.5v5"/>
+<path stroke="#acd6db" stroke-width="3" stroke-linecap="round" d="M61 108h.1M108 60h.1M255 26h.1M319 92h.1M43 35h.1"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <g transform="rotate(-25 151 84)">
+    <path d="M139 93V56q-14-14-1-33v20h16V23q14 15-1 33v37z" fill="#aed8dd"/>
+  </g>
+  <g transform="rotate(12 184 75)">
+    <path d="M168 22h28v68h-28z" fill="#ffcf83"/>
+    <path d="M168 31h13m-13 8h7m-7 8h13m-13 8h7m-7 8h13" stroke="#80513f" stroke-width="3"/>
+  </g>
+  <path d="M208 88l29-49" stroke="#a5ccd4" stroke-width="7"/>
+  <path d="M222 62l17-28" stroke="#70d9c1" stroke-width="15"/>
+  <path d="M100 69h160l-13 58H113z" fill="#b24f47" stroke="#0a1521" stroke-width="3"/>
+  <path d="M99 69h162v22H99z" fill="url(#light)" stroke="#0a1521" stroke-width="3"/>
+  <path d="M124 85h13v18h-13zm99 0h13v18h-13z" fill="url(#steel)" stroke="#141e28" stroke-width="2"/>
+  <path d="M166 98l-8 7 8 7m28-14 8 7-8 7m-11-16-6 18" stroke="#fff2cf" fill="none" stroke-width="4"/>
+</g>
+<text x="180" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="-.9" fill="#f0f8f5">ToolJam</text>
+<path d="M310 178l18-18m-15 0h15v15" fill="none" stroke="#ffa38c" stroke-width="4"/>
+</svg>

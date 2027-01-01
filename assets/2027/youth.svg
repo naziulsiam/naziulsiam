@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>Volunteering</title>
+<rect width="80" height="80" rx="16" fill="#0a1521"/>
+<circle cx="40" cy="40" r="35" fill="#112637" stroke="#ffab94" stroke-opacity=".6" stroke-dasharray="1 5"/>
+<g fill="none" stroke="#ffab94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M40 51L20 33C6 17 30 5 40 22 50 5 74 17 60 33Z" fill="#713f47"/>
+  <path d="M11 42l5 14 17 10m36-24-5 14-17 10M20 48l10 7m30-7-10 7" stroke="#fff2df"/>
+</g>
+</svg>

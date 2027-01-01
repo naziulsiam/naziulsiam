@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>Web and data</title>
+<rect width="80" height="80" rx="16" fill="#0a1521"/>
+<circle cx="40" cy="40" r="35" fill="#112637" stroke="#91d3ff" stroke-opacity=".6" stroke-dasharray="1 5"/>
+<g fill="none" stroke="#91d3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 52l27 14 27-14M13 40l27 14 27-14"/><path d="M13 28l27 14 27-14-27-14z" fill="#276489" stroke="#daf5ff"/>
+</g>
+</svg>

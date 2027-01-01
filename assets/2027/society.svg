@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img">
+<title>ZeroDay</title>
+<rect width="80" height="80" rx="16" fill="#0a1521"/>
+<circle cx="40" cy="40" r="35" fill="#112637" stroke="#8be5c6" stroke-opacity=".6" stroke-dasharray="1 5"/>
+<g fill="none" stroke="#8be5c6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M19 19l21-7 21 7v17q0 19-21 31-21-12-21-31z" fill="#174451"/>
+  <path d="M29 30l8 7-8 7m12 0h10" stroke="#effff7" stroke-width="4"/>
+</g>
+</svg>

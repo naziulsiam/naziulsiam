@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="198" viewBox="0 0 360 198" role="img" aria-labelledby="title desc">
+<title id="title">CyberSense</title>
+<desc id="desc">A magnifying glass inspects a suspicious message.</desc>
+
+<defs>
+  <radialGradient id="sky" cx="50%" cy="31%" r="68%">
+    <stop stop-color="#21506d"/><stop offset="1" stop-color="#0a1521"/>
+  </radialGradient>
+  <linearGradient id="light" x2=".32" y2="1">
+    <stop stop-color="#f4fff1"/><stop offset="1" stop-color="#88d6fa"/>
+  </linearGradient>
+  <linearGradient id="steel" x2=".6" y2="1">
+    <stop stop-color="#386376"/><stop offset="1" stop-color="#102332"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="358" height="196" rx="14" fill="url(#sky)" stroke="#284454" stroke-width="2"/>
+<g fill="none" stroke="#88d6fa" opacity=".34">
+  <circle cx="180" cy="74" r="65" stroke-dasharray="2 6"/>
+  <path d="M22 116Q163 136 337 24M23 51Q159 16 336 112" opacity=".5"/>
+</g>
+<path stroke="#88d6fa" stroke-width="2" d="M36 79h10m-5-5v10M83 26h6m-3-3v6M277 108h10m-5-5v10M292 59h5m-2.5-2.5v5"/>
+<path stroke="#acd6db" stroke-width="3" stroke-linecap="round" d="M61 108h.1M108 60h.1M255 26h.1M319 92h.1M43 35h.1"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <g transform="rotate(-9 166 78)" stroke="#142f40" stroke-width="3">
+    <rect x="98" y="40" width="143" height="84" rx="9" fill="url(#light)"/>
+    <path d="M104 122l59-52 70 52z" fill="#7bbad7" stroke="#508fab"/>
+    <path d="M99 45l64 46q6 4 12 0l65-46" fill="#dbfaff"/>
+  </g>
+  <path d="M232 90l34 34" stroke="#0a1721" stroke-width="19"/>
+  <path d="M232 90l34 34" stroke="#70b2cb" stroke-width="11"/>
+  <circle cx="210" cy="65" r="40" fill="#102838" stroke="#091722" stroke-width="5"/>
+  <circle cx="210" cy="65" r="36" fill="none" stroke="#aff4ee" stroke-width="5"/>
+  <path d="M210 42l23 40h-46z" fill="#ffba85"/>
+  <path d="M210 57v11m0 7v.1" stroke="#212e37" stroke-width="5"/>
+</g>
+<text x="180" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="-.9" fill="#f0f8f5">CyberSense</text>
+<path d="M310 178l18-18m-15 0h15v15" fill="none" stroke="#88d6fa" stroke-width="4"/>
+</svg>
