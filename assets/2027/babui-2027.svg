@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="186" viewBox="0 0 1040 186" role="img" aria-labelledby="title desc">
+<title id="title">Babui</title><desc id="desc">Web design studio and NFC-powered digital identity products.</desc>
+<defs><clipPath id="clip"><rect width="1040" height="186" rx="16"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="1040" height="186" fill="#273529"/>
+<path d="M0 0h8v186H0z" fill="#d5c99f"/>
+<rect x="748" y="0" width="292" height="186" fill="#d5c99f" fill-opacity=".085"/>
+<path d="M748 0v186" stroke="#d5c99f" stroke-opacity=".35"/>
+<text x="34" y="36" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="bold" letter-spacing="2" fill="#d5c99f">01 / PRODUCT ENGINEERING</text>
+<text x="31" y="89" font-family="Georgia,Times New Roman,serif" font-size="45" fill="#f5f5ef">Babui</text>
+<text x="34" y="124" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#d4ded6">Web design studio and NFC-powered</text>
+<text x="34" y="152" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#d4ded6">digital identity products.</text>
+<g transform="translate(775 42) rotate(-9 87 50)"><rect width="159" height="97" rx="13" fill="#c2bc9f"/><rect x="5" y="5" width="149" height="87" rx="10" fill="#222e27" stroke="#d7cba7"/><path d="M15 16h35v2H15z" fill="#d7cba7"/><text x="17" y="78" font-size="22" font-family="Georgia,serif" fill="#ede8d7">babui.</text><path d="M124 33q12 12 0 24M131 29q17 16 0 32M138 24q23 22 0 42" fill="none" stroke="#e5d9b8" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(899 48) rotate(8 48 64)"><rect width="76" height="111" rx="12" fill="#ece9de" stroke="#bfbba3" stroke-width="2"/><rect x="7" y="8" width="62" height="95" rx="8" fill="#274035"/><circle cx="38" cy="32" r="12" fill="#e0d7b5"/><rect x="17" y="51" width="42" height="4" rx="2" fill="#d7decb"/><rect x="22" y="60" width="32" height="4" rx="2" fill="#9aaea0"/><rect x="17" y="73" width="42" height="12" rx="6" fill="#d5c99f"/></g>
+<path d="M1009 25h-14m14 0v14m0-14l-20 20" fill="none" stroke="#d5c99f" stroke-width="2" stroke-linecap="round"/>
+</g></svg>
