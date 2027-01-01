@@ -1,38 +1,22 @@
-<div align="center">
+[![Ali Siam — Software engineering and cybersecurity, London, UK](./assets/2027/header-2027.svg)](https://alisiam.vercel.app/)
 
-<img src="./assets/2027/header-2027.svg" width="100%" alt="Ali Siam — Software engineering and cybersecurity. Building thoughtful, secure digital products. Computer Science at LSBU, London, UK." />
+**[Portfolio ↗](https://alisiam.vercel.app/)**  ·  [LinkedIn](https://linkedin.com/in/naziulsiam)  ·  [Email](mailto:naziulsiam3@gmail.com)
 
-<br />
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-365345?style=for-the-badge&logo=vercel&logoColor=white)](https://alisiam.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-365345?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naziulsiam)
-[![Email](https://img.shields.io/badge/EMAIL-365345?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naziulsiam3@gmail.com)
-
-</div>
-
-## About
-
-I'm a **Computer Science student at London South Bank University**, a developer and a former junior penetration tester. I build digital products with an emphasis on usable design, reliable systems and security from the start.
-
-| Currently | Focus |
-| :--- | :--- |
-| **Babui** · Co-founder & CTO (voluntary) | Web experiences and NFC-powered digital identity |
-| **14 Parish** · University placement | Website development and operational tools |
-| **LSBU ZeroDay** · Founder | Cybersecurity community and hands-on learning |
+I'm **Ali Siam**, a developer and former junior penetration tester based in London, UK. I study Computer Science at **London South Bank University**. I build web products with a focus on usability, reliability and security.
 
 ## Featured work
 
-<a href="https://babui.co.uk/"><img src="./assets/2027/babui-2027.svg" width="100%" alt="Babui — product engineering. Web design studio and NFC-powered digital identity products." /></a>
+[![Babui — NFC card and digital profile on a phone](./assets/2027/babui-2027.svg)](https://babui.co.uk/)
 
-Building secure card activation, self-managed digital profiles and customer-facing experiences. **[Explore Babui ↗](https://babui.co.uk/)**
+**[Babui](https://babui.co.uk/)** is a web design studio that also builds NFC digital identity products. I volunteer as co-founder and CTO. I work on customer-facing websites, secure card activation and tools that let customers manage their own digital profiles.
 
-<a href="https://github.com/naziulsiam/14parish"><img src="./assets/2027/parish-2027.svg" width="100%" alt="14 Parish — university placement. A responsive website for a Brixton restaurant and its customers." /></a>
+[![14 Parish — restaurant menu and ordering interface](./assets/2027/parish-2027.svg)](https://github.com/naziulsiam/14parish)
 
-Developing a customer-facing restaurant website with an interactive menu and ordering links. **[View repository ↗](https://github.com/naziulsiam/14parish)**
+For my university placement at **[14 Parish](https://github.com/naziulsiam/14parish)**, a restaurant in Brixton, I’m developing a responsive website with an interactive menu and ordering links. I also work on tools for the restaurant’s day-to-day operations.
 
-<a href="https://github.com/naziulsiam/cybersense"><img src="./assets/2027/cybersense-2027.svg" width="100%" alt="CyberSense — security education. Interactive cybersecurity awareness training built around practical scenarios." /></a>
+[![CyberSense — security shield with connected nodes](./assets/2027/cybersense-2027.svg)](https://github.com/naziulsiam/cybersense)
 
-Helping users recognise phishing, social engineering and other common threats. **[View repository ↗](https://github.com/naziulsiam/cybersense)**
+**[CyberSense](https://github.com/naziulsiam/cybersense)** uses interactive training scenarios to help people recognise phishing, social engineering and other common cybersecurity threats.
 
 ### More projects
 
@@ -41,6 +25,12 @@ Helping users recognise phishing, social engineering and other common threats. *
 | [**ZeroQR**](https://github.com/naziulsiam/zeroqr) | Client-side QR generator with custom branding and export options. |
 | [**WeatherDash**](https://github.com/naziulsiam/weatherdash) | Animated weather dashboard built with React and TypeScript. |
 | [**ToolJam**](https://github.com/naziulsiam/tooljam) | Everyday web utilities, built with Next.js and TypeScript. |
+
+## Experience & community
+
+- **[LSBU ZeroDay Cyber Security Society](https://github.com/naziulsiam/zeroday-linktree)** · I founded this student-led community to support hands-on cybersecurity learning, workshops and awareness events.
+- **SoftBD** · As a junior penetration tester, I tested web and mobile applications and documented security findings.
+- **Bangladesh Red Crescent Youth** · Former volunteer.
 
 ## Technical toolkit
 
@@ -52,19 +42,3 @@ Helping users recognise phishing, social engineering and other common threats. *
 
 **Security**  
 `Burp Suite` · `Nmap` · `OWASP ZAP` · Web application security testing
-
-## Experience & community
-
-- **SoftBD** · Former junior penetration tester, testing web and mobile applications and documenting security findings.
-- **[LSBU ZeroDay Cyber Security Society](https://github.com/naziulsiam/zeroday-linktree)** · Founded a student-led community supporting cybersecurity education, workshops and awareness events.
-- **Bangladesh Red Crescent Youth** · Former volunteer.
-
----
-
-<div align="center">
-
-**Build with purpose. Think securely. Keep learning.**
-
-[Personal portfolio](https://alisiam.vercel.app/) · [LinkedIn](https://linkedin.com/in/naziulsiam) · [Contact](mailto:naziulsiam3@gmail.com)
-
-</div>
