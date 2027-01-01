@@ -1,27 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
-<title id="title">Ali Siam — Software, security and product engineering</title>
-<desc id="desc">A pine-green editorial banner with an abstract connected monogram. Computer Science at LSBU, London.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172923"/><stop offset="1" stop-color="#0d1b19"/></linearGradient>
-  <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3ebd7"/><stop offset="1" stop-color="#8fae91"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c6d8c7" stroke-opacity=".055"/></pattern>
-  <clipPath id="clip"><rect width="1040" height="300" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#clip)">
-  <rect width="1040" height="300" fill="url(#bg)"/>
-  <rect x="630" width="410" height="300" fill="url(#grid)"/>
-  <circle cx="866" cy="145" r="172" fill="none" stroke="#bbd1bb" stroke-opacity=".12"/>
-  <circle cx="866" cy="145" r="127" fill="none" stroke="#b1cbb2" stroke-opacity=".24" stroke-dasharray="2 9"/>
-  <circle cx="866" cy="145" r="86" fill="#243c31" fill-opacity=".68" stroke="#9ebc9d" stroke-opacity=".45"/>
-  <path d="M730 37L788 91M960 198L1007 252M739 233L794 192" fill="none" stroke="#a8c5a6" stroke-opacity=".42" stroke-width="1.2"/>
-  <circle cx="730" cy="37" r="4" fill="#c6d3b4"/><circle cx="1007" cy="252" r="3.5" fill="#c6d3b4"/><circle cx="739" cy="233" r="4" fill="#c6d3b4"/>
-  <path d="M801 183l43-88 43 88M821 150h47M913 105c-30-16-49 1-49 20 0 20 47 22 47 43 0 18-20 25-47 12" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M48 33h66" stroke="#a9c3a4" stroke-width="2"/>
-  <text x="48" y="65" fill="#a9c3a4" font-size="15" font-family="Arial,Helvetica,sans-serif" letter-spacing="3" font-weight="700">SOFTWARE ENGINEERING / CYBERSECURITY</text>
-  <text x="44" y="145" fill="#f5f5eb" font-size="76" font-family="Georgia,Times New Roman,serif" letter-spacing="-3">Ali Siam.</text>
-  <text x="48" y="190" fill="#e2e8db" font-size="25" font-family="Arial,Helvetica,sans-serif">Building thoughtful, secure digital products.</text>
-  <path d="M48 224h548" stroke="#c1d4c0" stroke-opacity=".25"/>
-  <circle cx="53" cy="257" r="5" fill="#a7c69a"/>
-  <text x="70" y="263" fill="#c4d5c9" font-family="Arial,Helvetica,sans-serif" font-size="19">Computer Science @ LSBU</text>
-  <text x="405" y="263" fill="#c4d5c9" font-family="Arial,Helvetica,sans-serif" font-size="19">London, UK</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title desc">
+  <title id="title">Ali Siam</title>
+  <desc id="desc">Software engineering and cybersecurity in London, UK. A layered code key sits inside a fine orbital track.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .motion { transform-origin: 740px 112px; animation: orbit 36s linear infinite }
+      @keyframes orbit { to { transform: rotate(360deg) } }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { animation: none }
+    }
+  </style>
+  <rect width="960" height="224" rx="16" fill="#102330"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" fill="#122632">
+    <path d="M42 44h22m-11-11v22" stroke="#8cf0ce" stroke-width="4"/>
+    <text x="80" y="51" font-size="19" letter-spacing="3" font-weight="bold" fill="#a5e8d9">LONDON, UK</text>
+    <text x="36" y="143" font-size="94" font-weight="bold" letter-spacing="-4" fill="#f6f8f5">Ali Siam<tspan fill="#8cf0ce">.</tspan></text>
+    <text x="42" y="190" font-size="26" fill="#d2e4eb">Software engineering &amp; cybersecurity</text>
+    <g fill="none" stroke="#456270">
+      <circle cx="740" cy="112" r="99" stroke-dasharray="1 6"/>
+      <ellipse cx="740" cy="112" rx="180" ry="58" transform="rotate(-19 740 112)"/>
+    </g>
+    <g class="motion" fill="#93f3ce">
+      <circle cx="740" cy="13" r="5"/>
+      <circle cx="740" cy="211" r="3"/>
+    </g>
+    <g transform="translate(740 112)" stroke-linejoin="round">
+      <path d="M-94 29 0-21 94 29v10L0 90l-94-51Z" fill="#254454" stroke="#6794a3"/>
+      <path d="M-94 29 0 80 94 29" fill="none" stroke="#7bb7bf"/>
+      <path d="M-94 8 0-43 94 8v11L0 70l-94-51Z" fill="#255f64" stroke="#75d6c3"/>
+      <path d="M-94 8 0 59 94 8" fill="#368480" stroke="#93f3ce"/>
+      <path d="M-94-31 0-82 94-31v27L0 47-94-4Z" fill="#4eae9e" stroke="#a5f5dc"/>
+      <path d="M0 20 94-31v27L0 47Z" fill="#2c807e"/>
+      <path d="M-94-31 0-82 94-31 0 20Z" fill="#97f1cf" stroke="#e0fff1" stroke-width="2"/>
+      <path d="M-25-43-48-31-25-19M25-43 48-31 25-19M10-51-10-11" stroke="#123543" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M-78-14l17 9m6 3 5 3" stroke="#cbffec" stroke-width="3"/>
+    </g>
+    <circle cx="874" cy="109" r="4" fill="#ffc39b"/>
+  </g>
+</svg>
