@@ -138,9 +138,15 @@ def render(data):
     repos = data["public_repos"]
     metrics = [("Contributions", data["contributions"]), ("Public repos", repos),
                ("Stars earned", data["stars_earned"])]
-    langs = sorted(data["language_by_repo"].items(), key=lambda pair: (-pair[1], pair[0]))
-    if len(langs) > 4 or any(len(k) > 12 for k, _ in langs):
-        raise ValueError("Review language legend layout before refreshing")
+    # Keep the graphic compact as the portfolio grows; group smaller or long labels.
+    entries = sorted(data["language_by_repo"].items(), key=lambda pair: (-pair[1], pair[0]))
+    if len(entries) <= 4 and all(len(k) <= 12 for k, _ in entries):
+        langs = entries
+    else:
+        langs = [(k, v) for k, v in entries if k != "Other" and len(k) <= 12][:3]
+        other = sum(v for k, v in entries if k not in {name for name, _ in langs})
+        if other:
+            langs.append(("Other", other))
     svg = ['''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="402" viewBox="0 0 800 402" role="img" aria-labelledby="title desc">
 <title id="title">GitHub observatory</title>
 <desc id="desc">Public profile totals, daily contribution levels and repository languages. A moving marker below the calendar is decorative.</desc>
@@ -203,7 +209,7 @@ def render(data):
                'Each square uses GitHub’s daily level, with Sunday at the top.\n\n'
                f'**{repos} public repositories** owned by me · **{data["stars_earned"]} stars earned** '
                'across those repositories, summed from GitHub’s stargazer counts.\n\n'
-               'Each repository counts once under its primary language on GitHub. '
+               'Each repository counts once under its primary language on GitHub. Smaller categories may be grouped as Other. '
                + ", ".join(f"{k} **{v}**" for k, v in langs) + ".")
     return result, summary
 
