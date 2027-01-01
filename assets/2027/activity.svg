@@ -13,7 +13,7 @@
 <path d="M306 67v69m239-69v69" stroke="#304758"/>
 <text x="60" y="39" font-size="18" fill="#80dfbc" font-family="Menlo,Consolas,monospace" letter-spacing="2">GITHUB OBSERVATORY</text>
 <text x="770" y="39" font-size="18" fill="#bed4df" font-family="Menlo,Consolas,monospace" text-anchor="end">2027-01-01</text>
-<text x="30" y="105" font-size="48" fill="#80dfbc" font-weight="bold">358</text>
+<text x="30" y="105" font-size="48" fill="#80dfbc" font-weight="bold">360</text>
 <text x="30" y="133" font-size="21" fill="#bed4df">Contributions</text>
 <text x="344" y="105" font-size="48" fill="#effaf7" font-weight="bold">24</text>
 <text x="344" y="133" font-size="21" fill="#bed4df">Public repos</text>
@@ -391,7 +391,7 @@
 <rect x="758" y="213" width="12" height="12" rx="2" fill="#203344" data-date="2026-12-29" data-level="0" data-count="0"/>
 <rect x="758" y="227" width="12" height="12" rx="2" fill="#203344" data-date="2026-12-30" data-level="0" data-count="0"/>
 <rect x="758" y="241" width="12" height="12" rx="2" fill="#53bfa3" data-date="2026-12-31" data-level="2" data-count="6"/>
-<rect x="758" y="255" width="12" height="12" rx="2" fill="#368c88" data-date="2027-01-01" data-level="1" data-count="2"/>
+<rect x="758" y="255" width="12" height="12" rx="2" fill="#53bfa3" data-date="2027-01-01" data-level="2" data-count="4"/>
 <path d="M30 290H770" stroke="#365465"/>
 <path class="trace" d="M30 290h10" stroke="#88ecd4" stroke-width="3" stroke-linecap="round"/>
 <text x="30" y="329" font-size="19" fill="#bed4df">Repositories by primary language</text>

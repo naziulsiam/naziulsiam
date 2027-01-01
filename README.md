@@ -7,11 +7,11 @@ I’m **Ali Siam**, a Computer Science student at **London South Bank University
 ![GitHub activity by day and public repositories by primary language. Figures below.](./assets/2027/activity.svg)
 
 <!-- stats -->
-Updated **2027-01-01** · **358 contributions** on GitHub’s public-view calendar (2025-12-28 to 2027-01-01, inclusive). Each square uses GitHub’s daily level, with Sunday at the top.
+Updated **2027-01-01** · **360 contributions** on GitHub’s public-view calendar (2025-12-28 to 2027-01-01, inclusive). Each square uses GitHub’s daily level, with Sunday at the top.
 
 **24 public repositories** owned by me · **10 stars earned** across those repositories, summed from GitHub’s stargazer counts.
 
-Each repository counts once under its primary language on GitHub. TypeScript **12**, JavaScript **5**, HTML **4**, Other **3**.
+Each repository counts once under its primary language on GitHub. Smaller categories may be grouped as Other. TypeScript **12**, JavaScript **5**, HTML **4**, Other **3**.
 <!-- /stats -->
 
 ## Selected work
